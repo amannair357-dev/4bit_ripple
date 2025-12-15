@@ -1,1 +1,1 @@
-# 4bit_ripple
+# FourBitRipple
